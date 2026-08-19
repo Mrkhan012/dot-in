@@ -1,0 +1,815 @@
+{
+  "overview": {
+    "title": "Health Conditions Overview",
+    "callouts": [
+      {
+        "text": "Chronics Lungs\nProblem",
+        "status": "critical",
+        "position": [-0.98, -0.18],
+        "anchor": [-0.16, -0.12]
+      },
+      {
+        "text": "Knee Problems",
+        "status": "critical",
+        "position": [-0.98, 0.42],
+        "anchor": [-0.12, 0.46]
+      },
+      {
+        "text": "Recovery slight\npain in the left\nside neck",
+        "link": "View in Details →",
+        "status": "healthy",
+        "position": [0.96, -0.62],
+        "anchor": [0.06, -0.68]
+      }
+    ],
+    "chart": {
+      "title": "Dopamine Levels During Physical Activity",
+      "axisLabel": "Meditation Stats",
+      "legend": ["Yoga Practice", "Post Activity", "Resting Phase"],
+      "series": [
+        {
+          "id": "dopamine",
+          "name": "Dopamine",
+          "points": [
+            [0, 62], [10, 71], [20, 96], [30, 88], [40, 63], [50, 92],
+            [60, 74], [70, 95], [80, 66], [90, 84], [100, 58], [110, 79],
+            [120, 88]
+          ]
+        },
+        {
+          "id": "serotonin",
+          "name": "Serotonin",
+          "points": [
+            [0, 55], [10, 84], [20, 91], [30, 72], [40, 86], [50, 68],
+            [60, 90], [70, 61], [80, 83], [90, 70], [100, 93], [110, 66],
+            [120, 81]
+          ]
+        }
+      ]
+    },
+    "genomic": {
+      "title": "ABOUT Hyperprolactinemia",
+      "body": "This condition is characterized by abnormally high levels of prolactin in the blood, which can result from various factors, including dopamine dysfunction, certain medications, or tumors of the pituitary gland (prolactinomas).",
+      "scoreLabel": "Hyperprolactinemia Score",
+      "scoreCaption": "From all projects",
+      "score": 95
+    },
+    "immuneTitle": "Immune system strength",
+    "immuneScore": 30,
+    "immuneStatus": "critical",
+    "immuneRecommendation": {
+      "title": "Immune System Recommendation:",
+      "intro": "Maintaining a strong immune system is essential for overall health and protection against illness.\n\nWe recommend:",
+      "status": "healthy",
+      "numbered": false,
+      "points": [
+        "Eating a balanced diet rich in fruits, vegetables, and proteins.",
+        "Staying hydrated and getting enough sleep (7–8 hours).",
+        "Regular exercise to boost immunity and reduce stress."
+      ]
+    },
+    "strengths": [
+      { "value": "0.05", "label": "HCV AntiBody", "status": "healthy" },
+      { "value": "0.05", "label": "HCV AntiBody", "status": "healthy" },
+      { "value": "0.05", "label": "HCV AntiBody", "status": "healthy" },
+      { "value": "0.05", "label": "HCV AntiBody", "status": "healthy" },
+      { "value": "0.05", "label": "HCV AntiBody", "status": "healthy" },
+      { "value": "0.05", "label": "HCV AntiBody", "status": "healthy" }
+    ],
+    "weaknesses": [
+      { "value": "0.05", "label": "HCV AntiBody", "status": "critical" },
+      { "value": "0.05", "label": "HCV AntiBody", "status": "critical" },
+      { "value": "0.05", "label": "HCV AntiBody", "status": "critical" },
+      { "value": "0.05", "label": "HCV AntiBody", "status": "critical" },
+      { "value": "0.05", "label": "HCV AntiBody", "status": "critical" },
+      { "value": "0.05", "label": "HCV AntiBody", "status": "critical" }
+    ]
+  },
+
+  "sections": [
+    {
+      "id": "organ",
+      "title": "Organ Metrics",
+      "organs": [
+        {
+          "id": "heart",
+          "name": "Heart",
+          "icon": "assets/Images/heart-organ-3.png",
+          "hero": "assets/Images/heart-organ.png",
+          "status": "healthy"
+        },
+        {
+          "id": "lungs",
+          "name": "Lungs",
+          "icon": "assets/Images/lungs-organ-1.png",
+          "status": "warning"
+        },
+        {
+          "id": "kidneys",
+          "name": "kidneys",
+          "icon": "assets/Images/kidney-organ-1.png",
+          "status": "healthy"
+        },
+        {
+          "id": "brain",
+          "name": "Brain",
+          "icon": "assets/Images/brain-organ-1.png",
+          "status": "healthy"
+        },
+        {
+          "id": "bones",
+          "name": "Bones",
+          "icon": "assets/Images/spine--1.png",
+          "status": "warning"
+        },
+        {
+          "id": "stomach",
+          "name": "Stomach",
+          "icon": "assets/Images/stomach-organ-1.png",
+          "status": "healthy"
+        },
+        {
+          "id": "intestine",
+          "name": "Intestine",
+          "icon": "assets/Images/intestine-organ-1.png",
+          "status": "critical"
+        }
+      ]
+    },
+    {
+      "id": "blood",
+      "title": "Blood Metrics",
+      "markerIds": ["mentzer", "hcv_antibody", "apolipoprotein_a1"]
+    },
+    {
+      "id": "hormone",
+      "title": "Hormone",
+      "markerIds": ["prolactin"]
+    }
+  ],
+
+  "details": [
+    {
+      "organId": "heart",
+      "overviewTitle": "Heart Conditions Overview",
+      "callouts": [
+        {
+          "text": "Better Cardiac\nCondition than Past.",
+          "status": "healthy",
+          "position": [-0.98, -0.30],
+          "anchor": [-0.18, -0.34]
+        },
+        {
+          "text": "Recovery phase\nwith mild\ndiscomfort noted",
+          "link": "View in Details →",
+          "status": "healthy",
+          "position": [0.98, -0.66],
+          "anchor": [0.10, -0.44]
+        },
+        {
+          "text": "Notice a minor\nblockage in the lower\n4 th chamber.",
+          "status": "critical",
+          "position": [-0.98, 0.34],
+          "anchor": [-0.14, 0.16]
+        }
+      ],
+      "conditions": [
+        {
+          "title": "Heart Condition",
+          "score": 76,
+          "status": "healthy"
+        },
+        {
+          "title": "Heart Attack (Myocardial Infarction)",
+          "score": 30,
+          "status": "critical",
+          "recommendation": {
+            "title": "For individuals who have experienced a heart attack (myocardial infarction), it is crucial to follow these health recommendations:",
+            "status": "critical",
+            "numbered": true,
+            "points": [
+              "Adopt a Heart-Healthy Diet – Eat more fruits, vegetables, whole grains, and lean proteins. Reduce salt, sugar, and unhealthy fats.",
+              "Regular Exercise – Engage in at least 30 minutes of moderate exercise (walking, cycling, swimming) most days of the week.",
+              "Manage Stress – Practice meditation, deep breathing, or yoga to keep stress levels in check.",
+              "Quit Smoking & Limit Alcohol – Avoid tobacco and limit alcohol intake to protect your heart.",
+              "Monitor Blood Pressure & Cholesterol – Regularly check your vitals and follow medical advice if needed.",
+              "Take Prescribed Medications – Follow your doctor's recommendations for heart health management.",
+              "Seek Immediate Help for Symptoms – If you experience chest pain, shortness of breath, or nausea, get medical help immediately."
+            ]
+          }
+        }
+      ],
+      "recommendation": {
+        "title": "Heart Health Recommendation :",
+        "intro": "Maintaining a healthy heart is essential for overall well-being and longevity.",
+        "status": "healthy",
+        "numbered": false,
+        "points": [
+          "Eating a heart-friendly diet rich in fruits, vegetables, whole grains, and lean proteins.",
+          "Reducing salt, sugar, and unhealthy fats to help manage blood pressure and cholesterol.",
+          "Staying active with regular cardiovascular exercise, such as any concerns early.",
+          "Managing stress through relaxation techniques and maintaining."
+        ]
+      },
+      "strengths": [
+        { "value": "0.05", "label": "HCV AntiBody", "status": "healthy" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "healthy" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "healthy" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "healthy" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "healthy" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "healthy" }
+      ],
+      "weaknesses": [
+        { "value": "0.05", "label": "HCV AntiBody", "status": "critical" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "critical" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "critical" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "critical" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "critical" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "critical" }
+      ],
+      "riskAssessment": {
+        "title": "Chronic Heart Disease Risk Assessment",
+        "metrics": [
+          { "name": "Mentzer", "range": "12.3 - 15.5 secs", "value": "16.7", "status": "warning" },
+          { "name": "HCV AntiBody", "range": "< 0.389", "value": "56.6", "status": "healthy" },
+          { "name": "Apolipoprotine A1", "range": "12.3 - 15.5 secs", "value": "14.9", "status": "critical" },
+          { "name": "Prothorombine Time", "range": "12.3 - 15.5 secs", "value": "6.2", "status": "warning" },
+          { "name": "HCV AntiBody", "range": "< 0.389", "value": "26.0", "status": "healthy" },
+          { "name": "Immunoglobulim E2", "range": "< 152.9 KUI/L", "value": "69", "status": "critical" }
+        ]
+      }
+    },
+    {
+      "organId": "lungs",
+      "overviewTitle": "Lungs Conditions Overview",
+      "callouts": [
+        {
+          "text": "Better Respiration\nCondition than Past.",
+          "status": "healthy",
+          "position": [-0.98, -0.52],
+          "anchor": [-0.14, -0.30]
+        },
+        {
+          "text": "Recovery phase\nwith better\noxygen Supply",
+          "link": "View in Details →",
+          "status": "healthy",
+          "position": [0.98, -0.34],
+          "anchor": [0.12, -0.20]
+        },
+        {
+          "text": "Notice a minor\nblockage in the lower.",
+          "status": "critical",
+          "position": [-0.98, 0.18],
+          "anchor": [-0.12, 0.14]
+        }
+      ],
+      "conditions": [
+        { "title": "Lungs Condition", "score": 66, "status": "warning" }
+      ],
+      "recommendation": {
+        "title": "Lungs Health Recommendation :",
+        "status": "healthy",
+        "numbered": false,
+        "points": [
+          "Maintaining healthy lungs is essential for overall well-being and vitality.",
+          "Eating a lung-friendly diet rich in fruits, vegetables, whole grains, and antioxidants to support respiratory health.",
+          "Avoiding smoking, air pollution, and harmful chemicals to protect lung function.",
+          "Staying active with regular aerobic exercise, such as walking, swimming, or cycling, to strengthen lung capacity.",
+          "Practicing deep breathing exercises and maintaining good."
+        ]
+      },
+      "strengths": [
+        { "value": "0.05", "label": "HCV AntiBody", "status": "healthy" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "healthy" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "healthy" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "healthy" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "healthy" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "healthy" }
+      ],
+      "weaknesses": [
+        { "value": "0.05", "label": "HCV AntiBody", "status": "critical" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "critical" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "critical" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "critical" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "critical" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "critical" }
+      ],
+      "riskAssessment": {
+        "title": "Chronic lungs Disease Risk Assessment",
+        "metrics": [
+          { "name": "Mentzer", "range": "12.3 - 15.5 secs", "value": "16.7", "status": "warning" },
+          { "name": "HCV AntiBody", "range": "< 0.389", "value": "56.6", "status": "healthy" },
+          { "name": "Apolipoprotine A1", "range": "12.3 - 15.5 secs", "value": "14.9", "status": "critical" },
+          { "name": "Prothorombine Time", "range": "12.3 - 15.5 secs", "value": "6.2", "status": "warning" },
+          { "name": "HCV AntiBody", "range": "< 0.389", "value": "26.0", "status": "healthy" },
+          { "name": "Immunoglobulim E2", "range": "< 152.9 KUI/L", "value": "69", "status": "critical" }
+        ]
+      }
+    },
+    {
+      "organId": "kidneys",
+      "overviewTitle": "Kidney Conditions Overview",
+      "callouts": [
+        {
+          "text": "Better Filtration\nRate than Past.",
+          "status": "healthy",
+          "position": [-0.98, -0.40],
+          "anchor": [-0.16, -0.22]
+        },
+        {
+          "text": "Recovery phase\nwith stable\nhydration levels",
+          "link": "View in Details →",
+          "status": "healthy",
+          "position": [0.98, -0.52],
+          "anchor": [0.14, -0.26]
+        },
+        {
+          "text": "Notice a trace of\nprotein in urine.",
+          "status": "critical",
+          "position": [-0.98, 0.24],
+          "anchor": [-0.12, 0.18]
+        }
+      ],
+      "conditions": [
+        { "title": "Kidney Condition", "score": 82, "status": "healthy" }
+      ],
+      "recommendation": {
+        "title": "Kidney Health Recommendation :",
+        "status": "healthy",
+        "numbered": false,
+        "points": [
+          "Drinking enough water through the day to support steady filtration.",
+          "Limiting salt and processed food to keep blood pressure in range.",
+          "Reviewing long-term painkiller use with your physician.",
+          "Keeping blood sugar within the advised band."
+        ]
+      },
+      "strengths": [
+        { "value": "0.05", "label": "HCV AntiBody", "status": "healthy" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "healthy" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "healthy" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "healthy" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "healthy" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "healthy" }
+      ],
+      "weaknesses": [
+        { "value": "0.05", "label": "HCV AntiBody", "status": "critical" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "critical" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "critical" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "critical" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "critical" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "critical" }
+      ],
+      "riskAssessment": {
+        "title": "Chronic Kidney Disease Risk Assessment",
+        "metrics": [
+          { "name": "Mentzer", "range": "12.3 - 15.5 secs", "value": "16.7", "status": "warning" },
+          { "name": "HCV AntiBody", "range": "< 0.389", "value": "56.6", "status": "healthy" },
+          { "name": "Apolipoprotine A1", "range": "12.3 - 15.5 secs", "value": "14.9", "status": "critical" },
+          { "name": "Prothorombine Time", "range": "12.3 - 15.5 secs", "value": "6.2", "status": "warning" },
+          { "name": "HCV AntiBody", "range": "< 0.389", "value": "26.0", "status": "healthy" },
+          { "name": "Immunoglobulim E2", "range": "< 152.9 KUI/L", "value": "69", "status": "critical" }
+        ]
+      }
+    },
+    {
+      "organId": "brain",
+      "overviewTitle": "Brain Conditions Overview",
+      "callouts": [
+        {
+          "text": "Better Focus\nSpan than Past.",
+          "status": "healthy",
+          "position": [-0.98, -0.42],
+          "anchor": [-0.16, -0.24]
+        },
+        {
+          "text": "Recovery phase\nwith improved\nsleep quality",
+          "link": "View in Details →",
+          "status": "healthy",
+          "position": [0.98, -0.54],
+          "anchor": [0.14, -0.28]
+        },
+        {
+          "text": "Notice elevated\nstress markers.",
+          "status": "critical",
+          "position": [-0.98, 0.22],
+          "anchor": [-0.12, 0.16]
+        }
+      ],
+      "conditions": [
+        { "title": "Brain Condition", "score": 88, "status": "optimal" }
+      ],
+      "recommendation": {
+        "title": "Brain Health Recommendation :",
+        "status": "healthy",
+        "numbered": false,
+        "points": [
+          "Protecting 7–8 hours of sleep to consolidate memory.",
+          "Adding omega-3 rich food to support cognitive function.",
+          "Taking short movement breaks during long focus blocks.",
+          "Practising a daily wind-down routine to lower cortisol."
+        ]
+      },
+      "strengths": [
+        { "value": "0.05", "label": "HCV AntiBody", "status": "healthy" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "healthy" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "healthy" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "healthy" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "healthy" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "healthy" }
+      ],
+      "weaknesses": [
+        { "value": "0.05", "label": "HCV AntiBody", "status": "critical" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "critical" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "critical" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "critical" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "critical" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "critical" }
+      ],
+      "riskAssessment": {
+        "title": "Chronic Neurological Risk Assessment",
+        "metrics": [
+          { "name": "Mentzer", "range": "12.3 - 15.5 secs", "value": "16.7", "status": "warning" },
+          { "name": "HCV AntiBody", "range": "< 0.389", "value": "56.6", "status": "healthy" },
+          { "name": "Apolipoprotine A1", "range": "12.3 - 15.5 secs", "value": "14.9", "status": "critical" },
+          { "name": "Prothorombine Time", "range": "12.3 - 15.5 secs", "value": "6.2", "status": "warning" },
+          { "name": "HCV AntiBody", "range": "< 0.389", "value": "26.0", "status": "healthy" },
+          { "name": "Immunoglobulim E2", "range": "< 152.9 KUI/L", "value": "69", "status": "critical" }
+        ]
+      }
+    },
+    {
+      "organId": "bones",
+      "overviewTitle": "Bone Conditions Overview",
+      "callouts": [
+        {
+          "text": "Better Posture\nthan Past.",
+          "status": "healthy",
+          "position": [-0.98, -0.44],
+          "anchor": [-0.16, -0.26]
+        },
+        {
+          "text": "Recovery phase\nwith improved\nbone density",
+          "link": "View in Details →",
+          "status": "healthy",
+          "position": [0.98, -0.50],
+          "anchor": [0.14, -0.24]
+        },
+        {
+          "text": "Notice mild wear in\nthe lumbar region.",
+          "status": "critical",
+          "position": [-0.98, 0.26],
+          "anchor": [-0.12, 0.20]
+        }
+      ],
+      "conditions": [
+        { "title": "Bone Condition", "score": 61, "status": "warning" }
+      ],
+      "recommendation": {
+        "title": "Bone Health Recommendation :",
+        "status": "healthy",
+        "numbered": false,
+        "points": [
+          "Adding calcium and vitamin D rich food to the daily plan.",
+          "Including weight-bearing exercise two to three times a week.",
+          "Correcting desk posture with a supported seating setup.",
+          "Reviewing supplement needs with your physician."
+        ]
+      },
+      "strengths": [
+        { "value": "0.05", "label": "HCV AntiBody", "status": "healthy" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "healthy" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "healthy" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "healthy" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "healthy" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "healthy" }
+      ],
+      "weaknesses": [
+        { "value": "0.05", "label": "HCV AntiBody", "status": "critical" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "critical" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "critical" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "critical" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "critical" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "critical" }
+      ],
+      "riskAssessment": {
+        "title": "Chronic Skeletal Risk Assessment",
+        "metrics": [
+          { "name": "Mentzer", "range": "12.3 - 15.5 secs", "value": "16.7", "status": "warning" },
+          { "name": "HCV AntiBody", "range": "< 0.389", "value": "56.6", "status": "healthy" },
+          { "name": "Apolipoprotine A1", "range": "12.3 - 15.5 secs", "value": "14.9", "status": "critical" },
+          { "name": "Prothorombine Time", "range": "12.3 - 15.5 secs", "value": "6.2", "status": "warning" },
+          { "name": "HCV AntiBody", "range": "< 0.389", "value": "26.0", "status": "healthy" },
+          { "name": "Immunoglobulim E2", "range": "< 152.9 KUI/L", "value": "69", "status": "critical" }
+        ]
+      }
+    },
+    {
+      "organId": "stomach",
+      "overviewTitle": "Stomach Conditions Overview",
+      "callouts": [
+        {
+          "text": "Better Digestion\nthan Past.",
+          "status": "healthy",
+          "position": [-0.98, -0.42],
+          "anchor": [-0.16, -0.24]
+        },
+        {
+          "text": "Recovery phase\nwith reduced\nacid reflux",
+          "link": "View in Details →",
+          "status": "healthy",
+          "position": [0.98, -0.52],
+          "anchor": [0.14, -0.26]
+        },
+        {
+          "text": "Notice occasional\nbloating after meals.",
+          "status": "critical",
+          "position": [-0.98, 0.24],
+          "anchor": [-0.12, 0.18]
+        }
+      ],
+      "conditions": [
+        { "title": "Stomach Condition", "score": 79, "status": "healthy" }
+      ],
+      "recommendation": {
+        "title": "Stomach Health Recommendation :",
+        "status": "healthy",
+        "numbered": false,
+        "points": [
+          "Eating smaller, more frequent meals to ease digestion.",
+          "Limiting late-night meals and spicy or acidic food.",
+          "Adding fermented food to support gut flora.",
+          "Staying hydrated between meals rather than during."
+        ]
+      },
+      "strengths": [
+        { "value": "0.05", "label": "HCV AntiBody", "status": "healthy" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "healthy" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "healthy" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "healthy" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "healthy" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "healthy" }
+      ],
+      "weaknesses": [
+        { "value": "0.05", "label": "HCV AntiBody", "status": "critical" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "critical" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "critical" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "critical" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "critical" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "critical" }
+      ],
+      "riskAssessment": {
+        "title": "Chronic Digestive Risk Assessment",
+        "metrics": [
+          { "name": "Mentzer", "range": "12.3 - 15.5 secs", "value": "16.7", "status": "warning" },
+          { "name": "HCV AntiBody", "range": "< 0.389", "value": "56.6", "status": "healthy" },
+          { "name": "Apolipoprotine A1", "range": "12.3 - 15.5 secs", "value": "14.9", "status": "critical" },
+          { "name": "Prothorombine Time", "range": "12.3 - 15.5 secs", "value": "6.2", "status": "warning" },
+          { "name": "HCV AntiBody", "range": "< 0.389", "value": "26.0", "status": "healthy" },
+          { "name": "Immunoglobulim E2", "range": "< 152.9 KUI/L", "value": "69", "status": "critical" }
+        ]
+      }
+    },
+    {
+      "organId": "intestine",
+      "overviewTitle": "Intestine Conditions Overview",
+      "callouts": [
+        {
+          "text": "Better Absorption\nthan Past.",
+          "status": "healthy",
+          "position": [-0.98, -0.42],
+          "anchor": [-0.16, -0.24]
+        },
+        {
+          "text": "Recovery phase\nwith improved\nmicrobiome",
+          "link": "View in Details →",
+          "status": "healthy",
+          "position": [0.98, -0.52],
+          "anchor": [0.14, -0.26]
+        },
+        {
+          "text": "Notice irregular\ntransit timing.",
+          "status": "critical",
+          "position": [-0.98, 0.24],
+          "anchor": [-0.12, 0.18]
+        }
+      ],
+      "conditions": [
+        { "title": "Intestine Condition", "score": 38, "status": "critical" }
+      ],
+      "recommendation": {
+        "title": "Intestine Health Recommendation :",
+        "status": "healthy",
+        "numbered": false,
+        "points": [
+          "Increasing dietary fibre gradually to steady transit time.",
+          "Adding probiotic sources to rebuild the microbiome.",
+          "Reducing ultra-processed food and artificial sweeteners.",
+          "Keeping a consistent meal schedule day to day."
+        ]
+      },
+      "strengths": [
+        { "value": "0.05", "label": "HCV AntiBody", "status": "healthy" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "healthy" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "healthy" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "healthy" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "healthy" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "healthy" }
+      ],
+      "weaknesses": [
+        { "value": "0.05", "label": "HCV AntiBody", "status": "critical" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "critical" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "critical" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "critical" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "critical" },
+        { "value": "0.05", "label": "HCV AntiBody", "status": "critical" }
+      ],
+      "riskAssessment": {
+        "title": "Chronic Intestinal Risk Assessment",
+        "metrics": [
+          { "name": "Mentzer", "range": "12.3 - 15.5 secs", "value": "16.7", "status": "warning" },
+          { "name": "HCV AntiBody", "range": "< 0.389", "value": "56.6", "status": "healthy" },
+          { "name": "Apolipoprotine A1", "range": "12.3 - 15.5 secs", "value": "14.9", "status": "critical" },
+          { "name": "Prothorombine Time", "range": "12.3 - 15.5 secs", "value": "6.2", "status": "warning" },
+          { "name": "HCV AntiBody", "range": "< 0.389", "value": "26.0", "status": "healthy" },
+          { "name": "Immunoglobulim E2", "range": "< 152.9 KUI/L", "value": "69", "status": "critical" }
+        ]
+      }
+    }
+  ],
+
+  "markers": [
+    {
+      "id": "mentzer",
+      "name": "Mentzer",
+      "value": "36.7",
+      "unit": "mcg/dL",
+      "verdict": "optimal",
+      "status": "warning",
+      "needleFraction": 0.5,
+      "badge": "Moderate 36.7",
+      "bands": [
+        { "label": "VERY LOW", "color": "FFF03D3D", "weight": 1 },
+        { "label": "LOW", "color": "FFFF7A2F", "weight": 1 },
+        { "label": "MODERATE", "color": "FFFFC93C", "weight": 1 },
+        { "label": "OPTIMAL", "color": "FFC6E32A", "weight": 1 },
+        { "label": "HIGH", "color": "FF5BC85B", "weight": 1 },
+        { "label": "VERY HIGH", "color": "FF2E9E4F", "weight": 1 }
+      ],
+      "ranges": [
+        { "range": "< 4.46 mcg/dL", "label": "VERY LOW", "color": "FFF03D3D" },
+        { "range": "< 6.46 mcg/dL", "label": "OPTIMAL", "color": "FF5BC85B" },
+        { "range": "< 8.46 mcg/dL", "label": "LOW", "color": "FFFF7A2F" },
+        { "range": "88.44 -9.2 mcg/dL", "label": "VERY HIGH", "color": "FF2E9E4F" },
+        { "range": "4.46 mcg/dL", "label": "MODERATE", "color": "FFFFC93C" },
+        { "range": "<10.46 -22.0  mcg/dL", "label": "VERY HIGH", "color": "FF2E9E4F" }
+      ],
+      "impactTitle": "Parameters that are generally impacted by LDL Cholesterol:",
+      "impactFactors": [
+        {
+          "title": "Diet (saturated fat, sugar intake)",
+          "detail": "Limit saturated fats and sugars to keep arteries clear and cholesterol in check."
+        },
+        {
+          "title": "Physical activity levels",
+          "detail": "Regular exercise strengthens the heart and improves circulation."
+        },
+        {
+          "title": "Body weight and waist circumference",
+          "detail": "Maintaining a healthy weight reduces strain on the heart and lowers risk factors."
+        }
+      ],
+      "aboutTitle": "ABOUT LDL CHOLESTEROL",
+      "aboutBody": "LDL Cholesterol, often referred to as \"bad cholesterol,\" plays a key role in heart health. Elevated LDL levels can lead to the buildup of plaque in arteries, increasing the risk of heart disease and stroke. Key functions and impacts of LDL cholesterol in the body include"
+    },
+    {
+      "id": "hcv_antibody",
+      "name": "HCV AntiBody",
+      "value": "0.05",
+      "unit": "index",
+      "verdict": "optimal",
+      "status": "healthy",
+      "needleFraction": 0.72,
+      "badge": "Optimal 0.05",
+      "bands": [
+        { "label": "VERY LOW", "color": "FFF03D3D", "weight": 1 },
+        { "label": "LOW", "color": "FFFF7A2F", "weight": 1 },
+        { "label": "MODERATE", "color": "FFFFC93C", "weight": 1 },
+        { "label": "OPTIMAL", "color": "FFC6E32A", "weight": 1 },
+        { "label": "HIGH", "color": "FF5BC85B", "weight": 1 },
+        { "label": "VERY HIGH", "color": "FF2E9E4F", "weight": 1 }
+      ],
+      "ranges": [
+        { "range": "< 0.02 index", "label": "VERY LOW", "color": "FFF03D3D" },
+        { "range": "0.04 - 0.08 index", "label": "OPTIMAL", "color": "FF5BC85B" },
+        { "range": "< 0.03 index", "label": "LOW", "color": "FFFF7A2F" },
+        { "range": "> 0.38 index", "label": "VERY HIGH", "color": "FF2E9E4F" },
+        { "range": "0.03 index", "label": "MODERATE", "color": "FFFFC93C" },
+        { "range": "0.12 - 0.38 index", "label": "VERY HIGH", "color": "FF2E9E4F" }
+      ],
+      "impactTitle": "Parameters that are generally impacted by HCV Antibody:",
+      "impactFactors": [
+        {
+          "title": "Liver enzyme balance",
+          "detail": "Elevated antibody counts often track with raised ALT and AST readings."
+        },
+        {
+          "title": "Immune response history",
+          "detail": "Past exposure keeps antibody levels detectable long after clearance."
+        },
+        {
+          "title": "Vaccination and treatment record",
+          "detail": "Recent antiviral therapy shifts the expected reference band."
+        }
+      ],
+      "aboutTitle": "ABOUT HCV ANTIBODY",
+      "aboutBody": "The HCV antibody test detects proteins the immune system produces in response to hepatitis C exposure. A reactive result indicates contact with the virus at some point and is normally followed by a confirmatory RNA test to establish whether the infection is still active."
+    },
+    {
+      "id": "apolipoprotein_a1",
+      "name": "Apolipoprotine A1",
+      "value": "14.9",
+      "unit": "mg/dL",
+      "verdict": "low",
+      "status": "critical",
+      "needleFraction": 0.22,
+      "badge": "Low 14.9",
+      "bands": [
+        { "label": "VERY LOW", "color": "FFF03D3D", "weight": 1 },
+        { "label": "LOW", "color": "FFFF7A2F", "weight": 1 },
+        { "label": "MODERATE", "color": "FFFFC93C", "weight": 1 },
+        { "label": "OPTIMAL", "color": "FFC6E32A", "weight": 1 },
+        { "label": "HIGH", "color": "FF5BC85B", "weight": 1 },
+        { "label": "VERY HIGH", "color": "FF2E9E4F", "weight": 1 }
+      ],
+      "ranges": [
+        { "range": "< 10.0 mg/dL", "label": "VERY LOW", "color": "FFF03D3D" },
+        { "range": "40.0 - 60.0 mg/dL", "label": "OPTIMAL", "color": "FF5BC85B" },
+        { "range": "10.0 - 20.0 mg/dL", "label": "LOW", "color": "FFFF7A2F" },
+        { "range": "> 90.0 mg/dL", "label": "VERY HIGH", "color": "FF2E9E4F" },
+        { "range": "20.0 - 40.0 mg/dL", "label": "MODERATE", "color": "FFFFC93C" },
+        { "range": "60.0 - 90.0 mg/dL", "label": "VERY HIGH", "color": "FF2E9E4F" }
+      ],
+      "impactTitle": "Parameters that are generally impacted by Apolipoprotein A1:",
+      "impactFactors": [
+        {
+          "title": "HDL cholesterol transport",
+          "detail": "ApoA1 is the main structural protein of HDL and drives reverse cholesterol transport."
+        },
+        {
+          "title": "Aerobic activity levels",
+          "detail": "Sustained aerobic exercise reliably raises circulating ApoA1."
+        },
+        {
+          "title": "Alcohol and smoking habits",
+          "detail": "Smoking suppresses ApoA1; moderate intake shifts the reading in both directions."
+        }
+      ],
+      "aboutTitle": "ABOUT APOLIPOPROTEIN A1",
+      "aboutBody": "Apolipoprotein A1 is the principal protein component of HDL particles. It activates the enzymes that let HDL collect excess cholesterol from tissue and return it to the liver, so a low reading is associated with reduced protective capacity against arterial plaque."
+    },
+    {
+      "id": "prolactin",
+      "name": "Prolactin",
+      "value": "48.2",
+      "unit": "ng/mL",
+      "verdict": "high",
+      "status": "critical",
+      "needleFraction": 0.86,
+      "badge": "High 48.2",
+      "bands": [
+        { "label": "VERY LOW", "color": "FFF03D3D", "weight": 1 },
+        { "label": "LOW", "color": "FFFF7A2F", "weight": 1 },
+        { "label": "MODERATE", "color": "FFFFC93C", "weight": 1 },
+        { "label": "OPTIMAL", "color": "FFC6E32A", "weight": 1 },
+        { "label": "HIGH", "color": "FF5BC85B", "weight": 1 },
+        { "label": "VERY HIGH", "color": "FF2E9E4F", "weight": 1 }
+      ],
+      "ranges": [
+        { "range": "< 2.0 ng/mL", "label": "VERY LOW", "color": "FFF03D3D" },
+        { "range": "5.0 - 15.0 ng/mL", "label": "OPTIMAL", "color": "FF5BC85B" },
+        { "range": "2.0 - 4.0 ng/mL", "label": "LOW", "color": "FFFF7A2F" },
+        { "range": "> 40.0 ng/mL", "label": "VERY HIGH", "color": "FF2E9E4F" },
+        { "range": "4.0 - 5.0 ng/mL", "label": "MODERATE", "color": "FFFFC93C" },
+        { "range": "15.0 - 40.0 ng/mL", "label": "VERY HIGH", "color": "FF2E9E4F" }
+      ],
+      "impactTitle": "Parameters that are generally impacted by Prolactin:",
+      "impactFactors": [
+        {
+          "title": "Dopamine regulation",
+          "detail": "Dopamine suppresses prolactin release, so dysfunction raises the reading."
+        },
+        {
+          "title": "Medication history",
+          "detail": "Several antipsychotics and antidepressants elevate prolactin as a side effect."
+        },
+        {
+          "title": "Pituitary gland health",
+          "detail": "Prolactinomas are the most common cause of a persistently high result."
+        }
+      ],
+      "aboutTitle": "ABOUT PROLACTIN",
+      "aboutBody": "Prolactin is produced by the pituitary gland and is best known for its role in lactation. Persistently high levels — hyperprolactinemia — can disrupt reproductive hormones and are commonly traced back to dopamine dysfunction, medication, or a benign pituitary tumour."
+    }
+  ]
+}
